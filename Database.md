@@ -23,4 +23,4 @@ mysql -uroot -p -e 'CREATE DATABASE repository;USE repository;CREATE TABLE users
 
 ### Configurazione accesso al database
 
-Modificare il file [`config.php`](https://gitlab2.educ.di.unito.it/st148379/FileRepository/blob/master/config.php) nella radice del progetto inserendo le credenziali del database.
+Modificare il file [`config.php`](https://github.com/BigNerd95/FileRepository_University/blob/master/config.php) nella radice del progetto inserendo le credenziali del database.
