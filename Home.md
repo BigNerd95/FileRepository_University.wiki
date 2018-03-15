@@ -18,7 +18,7 @@ E' fornita una implementazione del client in formato [web](front-end).
 ## Installazione
 
 Per installare il sito è necessario:
-- copiare la [radice](/../) del progetto nella directory del webserver
+- copiare la [radice](https://github.com/BigNerd95/FileRepository_University) del progetto nella directory del webserver
 - [creare](database#creazione) il database
 - [configurare](database##configurazione-accesso-al-database) l'accesso del server al database 
 
