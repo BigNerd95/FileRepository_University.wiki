@@ -28,7 +28,7 @@ Quando un utente registra un nuovo account, vene creata una nuova cartella dedic
 Le API per i file sono relative all'utente che ha effettuato l'accesso e permettono di:
 - ottenere la [**lista**](api-file#list) dei file caricati
 - [**caricare**](api-file#send) un nuovo file
-  - E' possibile cambiare la dimensione massima dei file caricabili modificando il file [/API/file/.htaccess] (/../blob/master/API/file/.htaccess), la dimensione massima impostata è di 2GB
+  - E' possibile cambiare la dimensione massima dei file caricabili modificando il file [/API/file/.htaccess](https://github.com/BigNerd95/FileRepository_University/blob/master/.htaccess), la dimensione massima impostata è di 2GB
 - verificare l'[**esistenza**](api-file#check) di un file
 - [**scaricare**](api-file#get) un file esistente
 - [**modificare**](api-file#edit) un file esistente
