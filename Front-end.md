@@ -49,10 +49,10 @@ Sono presenti la traduzione in italiano e in inglese, ma è possibile aggiungern
 
 # Mockup sezioni principali
 ## Login
-![login](/uploads/b131cd779d2988c2f14fe35738765bfb/login.png)
+![login](https://github.com/BigNerd95/FileRepository_University/raw/master/wiki_doc/login.png)
 
 ## Gestione files
-![files](/uploads/d6fa6f8fb96c197f834cfef781c7e64e/files.png)
+![files](https://github.com/BigNerd95/FileRepository_University/raw/master/wiki_doc/files.png)
 
 # Intercation design
-![intera_design](/uploads/17e6991a068a0390b7fc1f47cfd94a18/intera_design.png)
+![intera_design](https://github.com/BigNerd95/FileRepository_University/raw/master/wiki_doc/intera_design.png)
