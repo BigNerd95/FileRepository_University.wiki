@@ -1,9 +1,9 @@
 # Sezioni principali
 Il front end è suddiviso in quattro sezioni principali
-- [Login] (#login)
-- [Registrazione] (#registrazione)
-- [Gestione files] (#gestione-files)
-- [Impostazioni] (#impostazioni)
+- [Login](#login)
+- [Registrazione](#registrazione)
+- [Gestione files](#gestione-files)
+- [Impostazioni](#impostazioni)
 
 ## Login
 Questa è la sezione mostrata quando un utente arriva sul sito la prima volta.  
