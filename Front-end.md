@@ -45,7 +45,7 @@ Ogni input dell'utente (ad esempio il nome di un file caricato) è filtrato, pri
 
 # Multi lingua
 Il client supporta la traduzione automatica nella lingua dell'utente sulla base della lingua impostata nel browser.  
-Sono presenti la traduzione in italiano e in inglese, ma è possibile aggiungerne altre nel file [localization.js](https://gitlab2.educ.di.unito.it/st148379/FileRepository/blob/master/js/localization.js)
+Sono presenti la traduzione in italiano e in inglese, ma è possibile aggiungerne altre nel file [localization.js](https://github.com/BigNerd95/FileRepository_University/blob/master/js/localization.js)
 
 # Mockup sezioni principali
 ## Login
