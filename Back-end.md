@@ -3,7 +3,7 @@
 La struttura del server segue il pattern architetturale MVC.  
 Il Modello (Database e Repository) viene elaborato dal Controller (API) che fornisce le risorse alle View (client Web, client App) per implementare una qualsiasi rappresentazione dei dati.  
 
-![MVC](/uploads/271d8b5f4a81c2c106e6adec335d7155/MVC.png)
+![MVC](https://github.com/BigNerd95/FileRepository_University/raw/master/wiki_doc/MVC.png)
 
 # API
 Le API del back end sono suddivise in due parti:
