@@ -24,4 +24,4 @@ Per installare il sito è necessario:
 
 
 ## Demo
-![Download video](/uploads/bb0c0a15d8dac2373de078f2ad58323b/demo_site_m.m4v)
+[Download video](https://github.com/BigNerd95/FileRepository_University/blob/master/wiki_doc/demo_site_m.m4v?raw=true)
